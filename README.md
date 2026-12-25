@@ -202,6 +202,7 @@ npm run dev
 ```
 
 Open **`http://localhost:3000`** in your browser.
+Successfully done, now you can open the site.
 
 ---
 
